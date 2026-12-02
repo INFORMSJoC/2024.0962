@@ -70,7 +70,7 @@ Repeats the communication and baseline experiments on MovieLens-1M. Uses
 
 | Notebook | Contents |
 |---|---|
-| `(8) HM-random-2-out` | FOAF on a random 2-out graph. |
+| `HM-random-2-out` | FOAF on a random 2-out graph. |
 | `Decentralized_Method` | Decentralized MF baseline. |
 | `FedAvg` | Federated averaging baseline. |
 | `SVD_Gossip_Learning` | Gossip-learning baseline. |
