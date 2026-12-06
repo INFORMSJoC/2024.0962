@@ -1,4 +1,4 @@
-# FOAF
+# Decentralized Learning Without Model Aggregation: Theory and Applications to Recommender Systems
 
 This archive is distributed in association with the INFORMS Journal on Computing under the MIT License.
 
