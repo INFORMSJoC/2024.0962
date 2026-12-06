@@ -1,20 +1,42 @@
+[![INFORMS Journal on Computing Logo](https://INFORMSJoC.github.io/logos/INFORMS_Journal_on_Computing_Header.jpg)](https://pubsonline.informs.org/journal/ijoc)
+
 # Decentralized Learning Without Model Aggregation: Theory and Applications to Recommender Systems
 
-This archive is distributed in association with the INFORMS Journal on Computing under the MIT License.
+This archive is distributed in association with the [INFORMS Journal on Computing](https://pubsonline.informs.org/journal/ijoc) under the [MIT License](LICENSE).
 
 The software and data in this repository are a snapshot of the software and data that were used in the research reported on in the paper *Decentralized Learning Without Model Aggregation: Theory and Applications to Recommender Systems* by Xiwei Tang, Xuan Bi, Xiaoxiao Tang, Tao Li, and James Lee. 
-
-This repository contains the reusable Python package (`src/`), the Jupyter notebooks for every experiment (`code/`), and data-preparation notebooks (`dataset/`).
 
 ---
 
 
 ## Cite
 
+Please cite both the paper and this archived code repository using their respective DOIs:
+
+https://doi.org/10.1287/ijoc.2024.0962
+
+https://doi.org/10.1287/ijoc.2024.0962.cd
+
+BibTeX for this archived repository:
+
+```bibtex
+@misc{TangEtAl2026FOAF,
+  author =    {Tang, Xiwei and Bi, Xuan and Tang, Xiaoxiao and Li, Tao and Lee, James},
+  publisher = {INFORMS Journal on Computing},
+  title =     {{Decentralized Learning Without Model Aggregation: Theory and Applications to Recommender Systems}},
+  year =      {2026},
+  doi =       {10.1287/ijoc.XXXX.YYYY.cd},
+  url =       {https://github.com/INFORMSJoC/XXXX.YYYY},
+  note =      {Available for download at https://github.com/INFORMSJoC/XXXX.YYYY},
+}
+```
+
 ---
+## Description
+This repository contains the reusable Python package (`src/`), the Jupyter notebooks for every experiment (`code/`), and data-preparation notebooks (`dataset/`).
 
 
-## Repository layout
+### Repository layout
 
 ```
 FOAF-Decentralized-Federated-Learning/
@@ -30,7 +52,7 @@ FOAF-Decentralized-Federated-Learning/
 
 ---
 
-## The framework (`src/`)
+## The framework
 
 The FOAF pipeline has four building blocks. Every experiment notebook combines them in the same way:
 
@@ -44,7 +66,7 @@ per-user models (MF) + optimizers ───────────────�
 
 ---
 
-## Experiments (`code/`)
+## Experiments
 
 All notebooks start by moving the working directory to the repository root (they walk up until they find `src/`), so they can be opened from any subfolder and import `src` directly. Data are read from `dataset/` and most results are written to the repository root or to `ResultData/`.
 
@@ -79,7 +101,7 @@ Repeats the communication and baseline experiments on MovieLens-1M. Uses
 
 ---
 
-## Data (`dataset/`)
+## Data
 
 The `dataset/` folder holds the data-preparation notebooks. The raw data and the generated train/test files are **not** committed (`dataset/*.csv`, `*.data`, `*.inter` and `*.zip` are git-ignored). Download the raw files into `dataset/` and run the preparation notebooks there. They write the CSVs next to themselves, where the experiment notebooks and `src/data_utils.read_in_data` expect them.
 
