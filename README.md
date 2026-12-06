@@ -52,7 +52,7 @@ FOAF-Decentralized-Federated-Learning/
 
 ---
 
-## The framework
+## Framework
 
 The FOAF pipeline has four building blocks. Every experiment notebook combines them in the same way:
 
