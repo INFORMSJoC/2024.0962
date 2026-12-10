@@ -25,9 +25,9 @@ BibTeX for this archived repository:
   publisher = {INFORMS Journal on Computing},
   title =     {{Decentralized Learning Without Model Aggregation: Theory and Applications to Recommender Systems}},
   year =      {2026},
-  doi =       {10.1287/ijoc.XXXX.YYYY.cd},
-  url =       {https://github.com/INFORMSJoC/XXXX.YYYY},
-  note =      {Available for download at https://github.com/INFORMSJoC/XXXX.YYYY},
+  doi =       {10.1287/ijoc.2024.0962.cd},
+  url =       {https://github.com/INFORMSJoC/2024.0962},
+  note =      {Available for download at https://github.com/INFORMSJoC/2024.0962},
 }
 ```
 
